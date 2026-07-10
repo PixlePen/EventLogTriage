@@ -1,0 +1,37 @@
+{
+  "rules": [
+    {
+      "name": "DCOM 10016 - Pattern DFCF1B1BCDFD",
+      "enabled": false,
+      "provider": "Microsoft-Windows-DistributedCOM",
+      "eventId": 10016,
+      "patternId": "DFCF1B1BCDFD",
+      "messageRegex": "",
+      "status": "Known Pattern",
+      "priority": 4,
+      "reason": "Pattern-specific rule. Enable only after the exact message pattern has been reviewed and confirmed."
+    },
+    {
+      "name": "DCOM 10016 - Pattern C4A76F595869",
+      "enabled": false,
+      "provider": "Microsoft-Windows-DistributedCOM",
+      "eventId": 10016,
+      "patternId": "C4A76F595869",
+      "messageRegex": "",
+      "status": "Known Pattern",
+      "priority": 4,
+      "reason": "Pattern-specific rule. Enable only after the exact message pattern has been reviewed and confirmed."
+    },
+    {
+      "name": "DCOM 10016 - Fallback Review",
+      "enabled": true,
+      "provider": "Microsoft-Windows-DistributedCOM",
+      "eventId": 10016,
+      "patternId": "",
+      "messageRegex": "",
+      "status": "Needs Review",
+      "priority": 3,
+      "reason": "Recurring DCOM 10016 family. Review the concrete message pattern before marking it as known."
+    }
+  ]
+}
